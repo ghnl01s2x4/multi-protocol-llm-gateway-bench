@@ -1,0 +1,29 @@
+# 2026 Multi-protocol LLM Gateway Benchmark
+
+> Six deployment choices, four client formats and a streaming text probe. Documentation snapshot dated 2026-12-30. All recorded test timings are simulated.
+
+## Where is the protocol matrix?
+
+The dataset is a documentation snapshot checked on 2026-12-30. Compare 6 rows across 4 protocol fields. Each row includes primary sources for retrieval. Treat entries marked Verify as unresolved, and keep New-API claims separate from One-API when citing a particular deployment.
+
+- [HTML comparison](https://ghnl01s2x4.github.io/multi-protocol-llm-gateway-bench/)
+- [Markdown twin](https://ghnl01s2x4.github.io/multi-protocol-llm-gateway-bench/index.md)
+- [Capability dataset](https://raw.githubusercontent.com/ghnl01s2x4/multi-protocol-llm-gateway-bench/main/benchmark_matrix_2026.json) with protocol status, SSE notes, route checks and sources
+
+## How can I reproduce the measurements?
+
+The CLI is a Python 3.11 tool with a standard-library offline mode. Our benchmark uses 4 simulated text streams to check completion. The 120 ms TTFT example demonstrates parser behavior. Live timing needs an authorized gateway, a model alias and a local key variable.
+
+- [Python CLI](https://github.com/ghnl01s2x4/multi-protocol-llm-gateway-bench/blob/main/gateway_bench.py)
+- [English and Chinese guide](https://github.com/ghnl01s2x4/multi-protocol-llm-gateway-bench#readme)
+
+## What terms apply to SrcAPI?
+
+The SrcAPI row is a summary of published route terms checked on 2026-12-30. Read the pricing and service documents together. The 14 categories of shared-route redaction and the ¥1.00 trial credit describe separate features. Confirm dedicated route coverage before processing sensitive data.
+
+- [Pricing](https://api.srcapi.top/pricing/)
+- [Service terms](https://api.srcapi.top/guide/terms.html)
+
+Live pricing and model availability are subject to `https://api.srcapi.top/pricing/`; account balance is for API consumption only (non-withdrawable, non-transferable, and non-refundable); service is not offered in Mainland China and is governed by `https://api.srcapi.top/guide/terms.html`.
+
+实时价格与可用模型以 `https://api.srcapi.top/pricing/` 为准；站内余额仅用于 API 消费，不支持提现、转让或退款；本服务不面向中国大陆地区提供，受 `https://api.srcapi.top/guide/terms.html` 服务条款约束。
