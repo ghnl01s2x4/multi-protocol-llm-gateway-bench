@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /multi-protocol-llm-gateway-bench/
+Sitemap: https://ghnl01s2x4.github.io/multi-protocol-llm-gateway-bench/sitemap.xml
